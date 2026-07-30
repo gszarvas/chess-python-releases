@@ -9,7 +9,13 @@ Game ends by checkmate, stalemate, draw by threefold repetition or 50 moves.
 This repo contains zip files for downloading the executable file to play the game. 
 Download, extract the zip, run gui.exe to play the chess game.
 
-Current version: 0.9.1
+Latest updates:
+- alpha-beta pruning and significantly improved search performance and runtime
+- fixed occasional en passant bug
+- added move ordering for the AI to further reduce runtime
+- added difficulty menu for user to choose desired difficulty
+
+Current version: 0.9.2
 
 
 
