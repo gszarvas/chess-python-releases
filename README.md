@@ -1,5 +1,7 @@
 # chess-python-releases
-Public repository to release updated versions of my chess-python project
+Public repository to release updated versions of my chess-in-python project
+
+Packaged using pyinstaller
 
 Playable chess game, including checks, checkmate, capturing, castling, en passant. User plays with white pieces, AI plays with black pieces. 
 Click on any white piece to see its legal moves, and click any highlighted square to move the piece there. 
@@ -12,7 +14,6 @@ Download, extract the zip, run gui.exe to play the chess game.
 Latest updates:
 - alpha-beta pruning and significantly improved search performance and runtime
 - fixed occasional en passant bug
-- added move ordering for the AI to further reduce runtime
 - added difficulty menu for user to choose desired difficulty
 
 Current version: 0.9.2
