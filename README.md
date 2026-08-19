@@ -12,11 +12,12 @@ This repo contains zip files for downloading the executable file to play the gam
 Download, extract the zip, run gui.exe to play the chess game.
 
 Latest updates:
-- alpha-beta pruning and significantly improved search performance and runtime
-- fixed occasional en passant bug
-- added difficulty menu for user to choose desired difficulty
+- Significantly reduced search time for the AI opponent
+- Optimized in_check, evaluate_board
+- Added basic transposition table, iterative deepening, and killer move search for more aggressive pruning and faster search time
+- Added playable difficulties (depth) 5 and 6 to the game
 
-Current version: 0.9.2
+Current version: 0.9.4
 
 
 
