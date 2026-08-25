@@ -1,5 +1,6 @@
 # chess-python-releases
 Public repository to release updated versions of my chess-in-python project
+NOTE: all future versions will now be released on a playable website https://gszarvas.github.io/chess-web/
 
 Packaged using pyinstaller
 
